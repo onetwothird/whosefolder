@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://github.com/onetwothird/whosefolder/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/onetwothird/whosefolder/actions/workflows/test.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
-  <img alt="Node.js 22 or newer" src="https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg">
-  <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-brightgreen.svg">
+  <img alt="Written in Rust" src="https://img.shields.io/badge/written%20in-Rust-b7410e.svg">
+  <img alt="Windows, macOS and Linux" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg">
 </p>
 
 <p align="center">
@@ -37,17 +37,23 @@ back. `whosefolder` tells you which is which.
 - **Protects what matters.** Folders that can hold keys or sign-ins are always listed under
   *Keep*, even when their program is gone.
 - **Never deletes anything.** It only reads names, sizes and dates. It does not open your files.
-- **Works offline** on Windows, macOS and Linux, with no dependencies.
+- **Fast.** It uses every processor core. A home folder with 600,000 files took 9 seconds.
+- **Works offline** on Windows, macOS and Linux. It is one small program.
 
 ## Installation
 
-Requires [Node.js](https://nodejs.org) 22 or newer and [Git](https://git-scm.com).
+**Download:** get the file for your system from
+[Releases](https://github.com/onetwothird/whosefolder/releases), unpack it, and put the program in a
+folder on your PATH. The files are not code-signed, so Windows or macOS may ask you to
+confirm the first time.
+
+**With [Rust](https://rustup.rs) 1.88 or newer:**
 
 ```sh
-npm install -g github:onetwothird/whosefolder
+cargo install --locked --git https://github.com/onetwothird/whosefolder
 ```
 
-To remove it, run `npm uninstall -g whosefolder`.
+Version 0.1 was a Node.js package. To remove it, run `npm uninstall -g whosefolder`.
 
 ## Usage
 
@@ -74,10 +80,8 @@ $ whosefolder .gradle
 | `--caches` | Show only items that are usually safe to delete |
 | `--no-size` | Skip measuring sizes, for an instant answer |
 | `--seconds <n>` | Stop measuring after this many seconds (default 60) |
+| `--home <folder>` | Look in another folder instead of your home folder |
 | `--json` | Print JSON for scripts |
-
-Measuring reads the size of every file, so a home folder with hundreds of thousands of files
-can take up to a minute the first time.
 
 ## How it decides
 
@@ -126,7 +130,7 @@ program makes it:
 careful one. Then run the tests:
 
 ```sh
-npm test
+cargo test
 ```
 
 Commit messages follow [Conventional Commits](https://www.conventionalcommits.org).
