@@ -1,6 +1,6 @@
 [package]
 name = "whosefolder"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 rust-version = "1.88"
 description = "Find out which program made each hidden folder in your home folder, how big it is, and whether you can remove it."
