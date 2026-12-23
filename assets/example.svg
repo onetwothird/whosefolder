@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 761" width="740" height="761" role="img" aria-labelledby="t">
+<title id="t">whosefolder listing hidden folders with their size, age and the program that made them, grouped into possible leftovers, usually safe to delete, settings and data, keep, and not recognized</title>
+<rect x=".5" y=".5" width="739" height="760" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#d1d7e0">
+<text y="58"><tspan x="24.0" textLength="8.4" fill="#9198a1">$</tspan><tspan x="40.9" textLength="92.7" >whosefolder</tspan></text>
+<text y="100"><tspan x="24.0" textLength="92.7" fill="#f0f6fc" font-weight="700">whosefolder</tspan><tspan x="133.6" textLength="328.8" fill="#9198a1">12 hidden items in C:\Users\dev, 538 MB</tspan></text>
+<text y="142"><tspan x="24.0" textLength="151.7" fill="#e3b341" font-weight="700">Possible leftovers</tspan><tspan x="192.6" textLength="50.6" fill="#9198a1">129 MB</tspan></text>
+<text y="163"><tspan x="24.0" textLength="666.0" fill="#9198a1">I could not find the program that made these. Check before you delete anything.</tspan></text>
+<text y="184"><tspan x="57.7" textLength="42.1" fill="#9198a1">88 MB</tspan><tspan x="116.7" textLength="75.9" fill="#9198a1">14 months</tspan><tspan x="201.0" textLength="50.6" >.pyenv</tspan><tspan x="327.5" textLength="42.1" >pyenv</tspan></text>
+<text y="205"><tspan x="57.7" textLength="42.1" fill="#9198a1">41 MB</tspan><tspan x="116.7" textLength="75.9" fill="#9198a1">21 months</tspan><tspan x="201.0" textLength="50.6" >.rbenv</tspan><tspan x="327.5" textLength="42.1" >rbenv</tspan></text>
+<text y="247"><tspan x="24.0" textLength="185.5" fill="#56d364" font-weight="700">Usually safe to delete</tspan><tspan x="226.3" textLength="50.6" fill="#9198a1">109 MB</tspan></text>
+<text y="268"><tspan x="24.0" textLength="387.8" fill="#9198a1">Caches and histories. Close the program first.</tspan></text>
+<text y="289"><tspan x="57.7" textLength="42.1" fill="#9198a1">73 MB</tspan><tspan x="116.7" textLength="42.1" fill="#9198a1">today</tspan><tspan x="201.0" textLength="50.6" >.cache</tspan><tspan x="327.5" textLength="109.6" >Many programs</tspan></text>
+<text y="310"><tspan x="57.7" textLength="42.1" fill="#9198a1">36 MB</tspan><tspan x="116.7" textLength="50.6" fill="#9198a1">2 days</tspan><tspan x="201.0" textLength="33.7" >.npm</tspan><tspan x="327.5" textLength="25.3" >npm</tspan></text>
+<text y="331"><tspan x="49.3" textLength="50.6" fill="#9198a1">4.2 KB</tspan><tspan x="116.7" textLength="42.1" fill="#9198a1">1 day</tspan><tspan x="201.0" textLength="109.6" >.bash_history</tspan><tspan x="327.5" textLength="33.7" >Bash</tspan></text>
+<text y="373"><tspan x="24.0" textLength="143.3" fill="#79c0ff" font-weight="700">Settings and data</tspan><tspan x="184.2" textLength="50.6" fill="#9198a1">286 MB</tspan></text>
+<text y="394"><tspan x="24.0" textLength="311.9" fill="#9198a1">Keep these while you use the program.</tspan></text>
+<text y="415"><tspan x="49.3" textLength="50.6" fill="#9198a1">124 MB</tspan><tspan x="116.7" textLength="59.0" fill="#9198a1">47 days</tspan><tspan x="201.0" textLength="59.0" >.gradle</tspan><tspan x="327.5" textLength="50.6" >Gradle</tspan></text>
+<text y="436"><tspan x="57.7" textLength="42.1" fill="#9198a1">97 MB</tspan><tspan x="116.7" textLength="59.0" fill="#9198a1">31 days</tspan><tspan x="201.0" textLength="59.0" >.rustup</tspan><tspan x="327.5" textLength="109.6" >rustup (Rust)</tspan></text>
+<text y="457"><tspan x="57.7" textLength="42.1" fill="#9198a1">65 MB</tspan><tspan x="116.7" textLength="42.1" fill="#9198a1">today</tspan><tspan x="201.0" textLength="59.0" >.vscode</tspan><tspan x="327.5" textLength="151.7" >Visual Studio Code</tspan></text>
+<text y="478"><tspan x="57.7" textLength="42.1" fill="#9198a1">223 B</tspan><tspan x="116.7" textLength="59.0" fill="#9198a1">38 days</tspan><tspan x="201.0" textLength="84.3" >.gitconfig</tspan><tspan x="327.5" textLength="25.3" >Git</tspan></text>
+<text y="520"><tspan x="24.0" textLength="33.7" fill="#ff7b72" font-weight="700">Keep</tspan><tspan x="74.6" textLength="42.1" fill="#9198a1">14 MB</tspan></text>
+<text y="541"><tspan x="24.0" textLength="556.4" fill="#9198a1">These can hold keys, sign-ins or other things you cannot get back.</tspan></text>
+<text y="562"><tspan x="57.7" textLength="42.1" fill="#9198a1">14 MB</tspan><tspan x="116.7" textLength="42.1" fill="#9198a1">today</tspan><tspan x="201.0" textLength="59.0" >.claude</tspan><tspan x="327.5" textLength="92.7" >Claude Code</tspan></text>
+<text y="583"><tspan x="49.3" textLength="50.6" fill="#9198a1">1.9 KB</tspan><tspan x="116.7" textLength="59.0" fill="#9198a1">41 days</tspan><tspan x="201.0" textLength="33.7" >.ssh</tspan><tspan x="327.5" textLength="25.3" >SSH</tspan></text>
+<text y="625"><tspan x="24.0" textLength="118.0" fill="#d2a8ff" font-weight="700">Not recognized</tspan><tspan x="158.9" textLength="42.1" fill="#9198a1">18 KB</tspan></text>
+<text y="646"><tspan x="24.0" textLength="429.9" fill="#9198a1">Not in the list yet. Look inside before you decide.</tspan></text>
+<text y="667"><tspan x="57.7" textLength="42.1" fill="#9198a1">18 KB</tspan><tspan x="116.7" textLength="67.4" fill="#9198a1">8 months</tspan><tspan x="201.0" textLength="109.6" >.mystery-tool</tspan><tspan x="327.5" textLength="59.0" fill="#9198a1">unknown</tspan></text>
+<text y="709"><tspan x="24.0" textLength="472.1" fill="#9198a1">The second column is when something inside last changed.</tspan></text>
+<text y="730"><tspan x="24.0" textLength="311.9" fill="#9198a1">For details, run: whosefolder .gradle</tspan></text>
+</g>
+</svg>
