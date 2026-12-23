@@ -1,0 +1,30 @@
+[package]
+name = "whosefolder"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Find out which program made each hidden folder in your home folder, how big it is, and whether you can remove it."
+license = "MIT"
+repository = "https://github.com/onetwothird/whosefolder"
+readme = "README.md"
+keywords = ["dotfiles", "disk-usage", "cleanup", "home", "cli"]
+categories = ["command-line-utilities", "filesystem"]
+include = ["/src", "/tests", "/README.md", "/LICENSE"]
+
+[dependencies]
+anstream = "1"
+clap = { version = "4.6", features = ["derive"] }
+rayon = "1.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
